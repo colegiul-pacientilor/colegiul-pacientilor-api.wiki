@@ -1,8 +1,9 @@
 ## Create registry: POST http://localhost:3001/registries
 
 				{
-					"name": "reg test 1",
-					"description": "some description",
+					"name": "Alzheimer",
+					"description": "Alzheimer register",
+					"status": "ACTIVE",
 					"fields": [
 						{
 							"label": "Name",
@@ -65,157 +66,188 @@
 
 ## Add case: http://localhost:3001/registries/5942dc67aff0a7296843882f/records 
 	{
-			 "values": [
-				{
-					"name": "Name",
-					"value": "Ionut Pistol",
-				},
-				{
-					"name": "CNP",
-					"value": "191212321321",
-				},
-				{
-					"name": "Gender",
-					"value": "Male",
-				},
-                                {
-					"name": "City",
-					"value": "Bucharest",
-				},
-				{
-					"name": "Address",
-					"value": "Dimitrie Pompeiu 6A",
-				},
-                                {
-							"name": "Diagnostic",
-							"value": "Alzheimer"
-						},
-						{
-							"label": "Alergy Description",
-							"value": "Some text"
-						},
-						{
-							"label": "Vaccinations",
-							"value": "Some text"
-						}
-			 ]
-	}
+	"values": [
+			{
+				"name": "Name",
+				"value": "Ionut Pistol"
+			},
+			{
+				"name": "CNP",
+				"value": "191212321321"
+			},
+			{
+				"name": "Gender",
+				"value": "Male"
+			},
+            {
+				"name": "City",
+				"value": "Bucharest"
+			},
+			{
+				"name": "Address",
+				"value": "Dimitrie Pompeiu 6A"
+			},
+			{
+				"name": "Diagnostic",
+				"value": "Alzheimer"
+			},
+			{
+				"label": "Alergy Description",
+				"value": "Some text"
+			},
+			{
+				"label": "Vaccinations",
+				"value": "Some text"
+			}
+		 ]
+        }
 
 ## Read registry: GET http://localhost:3001/registries/5942dc67aff0a7296843882f
 
-	{
-		"_id": "5942ad9ac172151e143a7b58",
-		"updatedAt": "2017-06-15T19:09:51.366Z",
-		"createdAt": "2017-06-15T15:54:02.619Z",
-		"name": "reg test 1",
-		"description": "some description",
-		"__v": 3,
-		"records": [
-			{
-				"values": [
-					{
-						"field_type": "type",
-						"value": "Ionut Pistol",
-						"name": "Name"
-					},
-					{
-						"field_type": "type",
-						"value": "191212321321",
-						"name": "CNP"
-					},
-					{
-						"field_type": "type",
-						"value": "Male",
-						"name": "Gender"
-					},
-					{
-						"field_type": "type",
-						"value": "Dimitrie Pompeiu 6A",
-						"name": "Address"
-					}
-				],
-				"name": "record1"
-			},
-			{
-				"values": [
-					{
-						"field_type": "type",
-						"value": "Ionut Pistol",
-						"name": "Name"
-					},
-					{
-						"field_type": "type",
-						"value": "191212321321",
-						"name": "CNP"
-					},
-					{
-						"field_type": "type",
-						"value": "Male",
-						"name": "Gender"
-					},
-					{
-						"field_type": "type",
-						"value": "Dimitrie Pompeiu 6A",
-						"name": "Address"
-					}
-				]
-			},
-			{
-				"values": [
-					{
-						"field_type": "type",
-						"value": "Ionut Pistol",
-						"name": "Name"
-					},
-					{
-						"field_type": "type",
-						"value": "191212321321",
-						"name": "CNP"
-					},
-					{
-						"field_type": "type",
-						"value": "Male",
-						"name": "Gender"
-					},
-					{
-						"field_type": "type",
-						"value": "Dimitrie Pompeiu 6A",
-						"name": "Address"
-					}
-				]
-			}
-		],
-		"fields": [
-			{
-				"label": "Name",
-				"description": "Patient full name",
-				"reg_type": "1",
-				"mandatory": "true",
-				"type": "type"
-			},
-			{
-				"label": "CPN",
-				"description": "Patient CNP",
-				"reg_type": "1",
-				"mandatory": "true",
-				"type": "type"
-			},
-			{
-				"label": "Gender",
-				"description": "Patient gender: male/female",
-				"reg_type": "1",
-				"mandatory": "true",
-				"type": "type"
-			},
-			{
-				"label": "Address",
-				"description": "Patient gender: male/female",
-				"reg_type": "1",
-				"mandatory": "true",
-				"type": "type"
-			}
-		],
-		"nbrRecords": 3,
-		"status": "DRAFT",
-		"creationDate": "2017-06-15T15:54:02.607Z"
-	}
+	[
+		{
+			"_id": "59431c5e3a5d2b10d0065a32",
+			"version": 1,
+			"status": "OPEN",
+			"creationDate": "2017-06-15T23:46:38.235Z",
+			"createdBy": "admin",
+			"values": [
+				{
+					"field_type": "type",
+					"value": "Ionut Pistol",
+					"name": "Name"
+				},
+				{
+					"field_type": "type",
+					"value": "191212321321",
+					"name": "CNP"
+				},
+				{
+					"field_type": "type",
+					"value": "Male",
+					"name": "Gender"
+				},
+				{
+					"field_type": "type",
+					"value": "Dimitrie Pompeiu 6A",
+					"name": "Address"
+				}
+			]
+		},
+		{
+			"_id": "59431c5f3a5d2b10d0065a33",
+			"version": 1,
+			"status": "OPEN",
+			"creationDate": "2017-06-15T23:46:39.368Z",
+			"createdBy": "admin",
+			"values": [
+				{
+					"field_type": "type",
+					"value": "Ionut Pistol",
+					"name": "Name"
+				},
+				{
+					"field_type": "type",
+					"value": "191212321321",
+					"name": "CNP"
+				},
+				{
+					"field_type": "type",
+					"value": "Male",
+					"name": "Gender"
+				},
+				{
+					"field_type": "type",
+					"value": "Dimitrie Pompeiu 6A",
+					"name": "Address"
+				}
+			]
+		},
+		{
+			"_id": "59431c603a5d2b10d0065a34",
+			"version": 1,
+			"status": "OPEN",
+			"creationDate": "2017-06-15T23:46:40.181Z",
+			"createdBy": "admin",
+			"values": [
+				{
+					"field_type": "type",
+					"value": "Ionut Pistol",
+					"name": "Name"
+				},
+				{
+					"field_type": "type",
+					"value": "191212321321",
+					"name": "CNP"
+				},
+				{
+					"field_type": "type",
+					"value": "Male",
+					"name": "Gender"
+				},
+				{
+					"field_type": "type",
+					"value": "Dimitrie Pompeiu 6A",
+					"name": "Address"
+				}
+			]
+		},
+		{
+			"_id": "59431c613a5d2b10d0065a35",
+			"version": 1,
+			"status": "OPEN",
+			"creationDate": "2017-06-15T23:46:41.483Z",
+			"createdBy": "admin",
+			"values": [
+				{
+					"field_type": "type",
+					"value": "Ionut Pistol",
+					"name": "Name"
+				},
+				{
+					"field_type": "type",
+					"value": "191212321321",
+					"name": "CNP"
+				},
+				{
+					"field_type": "type",
+					"value": "Male",
+					"name": "Gender"
+				},
+				{
+					"field_type": "type",
+					"value": "Dimitrie Pompeiu 6A",
+					"name": "Address"
+				}
+			]
+		},
+		{
+			"_id": "59431c623a5d2b10d0065a36",
+			"version": 1,
+			"status": "OPEN",
+			"creationDate": "2017-06-15T23:46:42.373Z",
+			"createdBy": "admin",
+			"values": [
+				{
+					"field_type": "type",
+					"value": "Ionut Pistol",
+					"name": "Name"
+				},
+				{
+					"field_type": "type",
+					"value": "191212321321",
+					"name": "CNP"
+				},
+				{
+					"field_type": "type",
+					"value": "Male",
+					"name": "Gender"
+				},
+				{
+					"field_type": "type",
+					"value": "Dimitrie Pompeiu 6A",
+					"name": "Address"
+				}
+			]
+		}
+	]
